@@ -1,0 +1,30 @@
+{
+  "name": "Default",
+  "mappings": {
+    "buttons": {
+      "2": "CROSS",
+      "3": "SQUARE",
+      "1": "CIRCLE",
+      "0": "TRIANGLE",
+      "5": "R1",
+      "4": "L1",
+      "7": "R2",
+      "6": "L2",
+      "11": "PS",
+      "10": "OPTIONS",
+      "8": "R3",
+      "9": "L3"
+    },
+    "axes": {
+      "0": "LEFT_X",
+      "1": "LEFT_Y",
+      "2": "RIGHT_X",
+      "3": "RIGHT_Y"
+    },
+    "hats": {
+      "0": "DPAD"
+    }
+  },
+  "axis_settings": {},
+  "layout": "playstation"
+}

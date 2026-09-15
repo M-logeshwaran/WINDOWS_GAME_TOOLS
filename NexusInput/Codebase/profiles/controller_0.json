@@ -1,0 +1,50 @@
+{
+  "name": "Default",
+  "mappings": {
+    "buttons": {
+      "0": "A",
+      "1": "B",
+      "2": "X",
+      "3": "Y",
+      "4": "BACK",
+      "5": "GUIDE",
+      "6": "START",
+      "7": "L3",
+      "8": "R3",
+      "9": "LB",
+      "10": "RB",
+      "11": "DPAD_UP"
+    },
+    "axes": {
+      "0": "LEFT_X",
+      "1": "LEFT_Y",
+      "2": "RIGHT_X",
+      "3": "RIGHT_Y"
+    },
+    "hats": {
+      "0": "DPAD"
+    }
+  },
+  "axis_settings": {
+    "0": {
+      "deadzone": 0.08,
+      "sensitivity": 1.0,
+      "invert": false
+    },
+    "1": {
+      "deadzone": 0.08,
+      "sensitivity": 1.0,
+      "invert": false
+    },
+    "2": {
+      "deadzone": 0.08,
+      "sensitivity": 1.0,
+      "invert": false
+    },
+    "3": {
+      "deadzone": 0.08,
+      "sensitivity": 1.0,
+      "invert": false
+    }
+  }
+}

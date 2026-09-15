@@ -1,0 +1,29 @@
+{
+  "name": "Default",
+  "mappings": {
+    "buttons": {
+      "0": "A",
+      "1": "B",
+      "2": "X",
+      "3": "Y",
+      "4": "LB",
+      "5": "RB",
+      "6": "BACK",
+      "7": "START",
+      "8": "L3",
+      "9": "R3"
+    },
+    "axes": {
+      "0": "LEFT_X",
+      "1": "LEFT_Y",
+      "2": "RIGHT_X",
+      "3": "RIGHT_Y",
+      "4": "LT",
+      "5": "RT"
+    },
+    "hats": {
+      "0": "DPAD"
+    }
+  },
+  "axis_settings": {}
+}

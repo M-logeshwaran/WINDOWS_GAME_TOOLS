@@ -1,0 +1,24 @@
+========================================================================
+GameFun - Direct Download & Quick Launch Guide
+========================================================================
+
+Choose your preferred way to run GameFun:
+
+1. Setup Wizard (Recommended):
+   Run 'GameFun_0.1.0_x64-setup.exe'. Follow the installer prompts to install
+   GameFun with Start Menu and Desktop shortcuts.
+
+2. Enterprise MSI Installer:
+   Run 'GameFun_0.1.0_x64_en-US.msi' for standard Windows Installer service
+   installations or automated deployments.
+
+3. Portable Version (Zero-install):
+   Simply run 'gamefun.exe' directly from any folder or USB stick. No
+   installation needed!
+
+Controls:
+- Plug in your Xbox or PlayStation controller before or after launch.
+- Navigate with D-Pad or Left Stick.
+- Press [A] (or Cross) to Select.
+- Press [B] (or Circle) to Go Back.
+- Press [X] or [Y] for on-screen shortcuts shown at the bottom prompt bar.
