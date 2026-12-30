@@ -40,34 +40,9 @@
 
 ## 2. System Architecture
 
-```mermaid
-flowchart TD
-    subgraph HARDWARE ["Input Hardware"]
-        PAD["Legacy / USB / Bluetooth Controller"]
-    end
-
-    subgraph NEXUS ["NexusInput (Python + PyQt5 + ViGEmBus)"]
-        CORE["core.py (SDL2 Event Loop & Mapping)"]
-        GUI["gui.py (Live Visual Mapper)"]
-        PROF["profiles/*.json (Saved Device Layouts)"]
-        VIGEM["Virtual Xbox 360 Gamepad (XInput)"]
-        PAD --> CORE
-        CORE <--> GUI
-        CORE <--> PROF
-        CORE --> VIGEM
-    end
-
-    subgraph GAMEFUN ["GameFun (Tauri 2.0 + Rust + React 18)"]
-        CTRL["src/controller/ (ControllerManager & FocusManager)"]
-        VIEWS["src/views/ (Home, Library, History, Profile, Search, Settings)"]
-        TUNING["src/tuning/ (optimizer.ts + 12 Game/Engine Adapters)"]
-        RUST["src-tauri/src/ (hardware_detector, store_providers, fps_overlay, tuning_engine)"]
-        DB["src-tauri/src/database/ (SQLite Migrations & Storage)"]
-        VIGEM --> CTRL --> VIEWS
-        VIEWS <--> TUNING
-        VIEWS <--> RUST <--> DB
-    end
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="WINDOWS_GAME_TOOLS Dual-Suite Architecture" width="100%" />
+</p>
 
 ---
 
@@ -82,23 +57,9 @@ flowchart TD
 
 ## 4. End-to-End Controller & Launch Flow
 
-```mermaid
-sequenceDiagram
-    autonumber
-    actor Gamer
-    participant NI as NexusInput (ViGEmBus)
-    participant UI as GameFun Frontend (React 18)
-    participant Core as GameFun Backend (Rust)
-    participant Game as Game Executable
-
-    Gamer->>NI: Press D-pad / Analog / Buttons
-    NI-->>UI: Emulate XInput Xbox 360 events
-    UI->>UI: FocusManager moves 2D spatial selection
-    Gamer->>UI: Press A to launch game
-    UI->>Core: Tauri IPC invoke("launch_game")
-    Core->>Game: Spawn process tree & elevate Win32 window
-    Core-->>UI: Track playtime, FPS overlay & save to SQLite
-```
+<p align="center">
+  <img src="./assets/launch_sequence.svg" alt="Controller Input and Game Launch Sequence" width="100%" />
+</p>
 
 ---
 
