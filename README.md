@@ -12,7 +12,7 @@
 [![Stores](https://img.shields.io/badge/Store%20Scanners-8%20Launchers-fbbf24?style=for-the-badge)](./GameFun/Codebase/src-tauri/src/README.md)
 [![Adapters](https://img.shields.io/badge/Tuning%20Adapters-10%20Engines%20%26%20Games-f472b6?style=for-the-badge)](./GameFun/Codebase/src/tuning/adapters/README.md)
 
-[Quick Start](#-quick-start) • [Projects](#-whats-inside) • [Architecture](#-architecture--data-flow) • [Repository Map](#-complete-repository-map) • [Customize & Extend](#-how-to-use--improve-it-for-yourself)
+[Quick Start](#-quick-start) • [Projects](#-why-this-repository-exists) • [Architecture](#-architecture--data-flow) • [Repository Map](#-complete-repository-map) • [Customize & Extend](#-how-to-use--improve-it-for-yourself)
 
 </div>
 
@@ -25,16 +25,8 @@ Two free Windows apps for playing PC games with a controller:
 - **NexusInput**: makes old or cheap USB controllers work like an Xbox controller.
 
 ## Which one do I need?
-- I want a game launcher → [download GameFun](./GameFun/Direct_Download/README.md)
+- I want a game launcher → [download GameFun](https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS/raw/HEAD/GameFun/Direct_Download/GameFun_0.1.0_x64-setup.exe)
 - My controller doesn't work in games → [run NexusInput](./NexusInput/README.md) (needs Python for now)
-
-## Get the code (developers)
-```powershell
-git clone https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS.git
-cd WINDOWS_GAME_TOOLS
-```
-
----
 
 ## 🌟 Why This Repository Exists
 
@@ -53,6 +45,12 @@ PC gaming on Windows is awesome — until you sit back with a controller and run
 ---
 
 ## ⚡ Quick Start
+
+### Get the code (developers)
+```powershell
+git clone https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS.git
+cd WINDOWS_GAME_TOOLS
+```
 
 <details open>
 <summary><b>Option A — Just want to play with GameFun? (No coding needed)</b></summary>
@@ -90,7 +88,7 @@ On first launch, NexusInput detects if the **ViGEmBus** virtual controller drive
 
 ---
 
-## 🏗️ Architecture & Data Flow
+## 🧱 Architecture & Data Flow
 
 <img src="./assets/wgt_ecosystem_flow.svg" alt="WINDOWS_GAME_TOOLS End-to-End Animated Flow" width="100%" />
 
@@ -193,7 +191,7 @@ WINDOWS_GAME_TOOLS/
 
 ---
 
-## 🛠️ How to Use & Improve It for Yourself
+## 🔧 How to Use & Improve It for Yourself
 
 - **Use it daily as a gamer:** Install GameFun for a living-room launcher across all your PC stores; add NexusInput only if you own generic USB/PlayStation controllers that games ignore.
 - **Add your favorite game to Auto-Tuning:** Drop one new TypeScript adapter file inside [`GameFun/Codebase/src/tuning/adapters/`](./GameFun/Codebase/src/tuning/adapters/README.md) and register it in `registry.ts` — the UI and backup engine automatically pick it up!
