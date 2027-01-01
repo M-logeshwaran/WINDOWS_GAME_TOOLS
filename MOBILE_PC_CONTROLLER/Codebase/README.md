@@ -34,7 +34,7 @@
 | **`pc_app/core.py`** | Parallel multi-player UDP router (`P1`–`P4`), `deviceId` tracking, button remapping, rumble forwarding, Windows autostart registry helper, and `SO_EXCLUSIVEADDRUSE` socket binding. |
 | **`pc_app/win_input.py`** | Zero-dependency Win32 `SendInput` wrapper (`ctypes`) for mouse moves/clicks/scroll, virtual keys, Unicode text, and media keys. |
 | **`pc_app/widgets.py`** | Custom Qt widgets: `SplashScreen`, `PerformanceChartWidget`, `QrPlaceholderWidget` (disabled), and `XboxControllerTesterWidget`. |
-| **`pc_app/build_exe.py`** | PyInstaller build script producing `releases/NexusPad-PC.exe` (rename or copy for versioned releases). |
+| **`pc_app/build_exe.py`** | Slim PyInstaller build script (~19.5 MB `.exe`) stripping unused Qt QML/OpenGL/WebGL binaries and outputting to `releases/`. |
 | **`pc_app/requirements.txt`** | Python dependencies (`PyQt5>=5.15.0`, `vgamepad>=0.1.0`). |
 | **`pc_app/assets/`** | Generated app logo (`nexuspad.png`), icon (`nexuspad.ico`), and console chime (`startup_chime.wav`). |
 | **`android/app/src/main/java/com/nexusinput/pad/`** | Full Kotlin source: `MainActivity.kt`, `model/` (`ControlConfig`, `ControllerState`, `LayoutProfile`, `LayoutRepository`), `service/` (`HapticsEngine`), `transport/` (`TransportManager`, `WifiUdpTransport`, `BluetoothHidTransport`, `HidDescriptor`), and `ui/` (`GamepadCanvasView`, `Dialogs`, `ScanningGraphicView`, `SplashOverlayView`, `ThemePalette`). |

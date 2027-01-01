@@ -10,7 +10,7 @@ Ready-to-run **NexusPad `v3.3`** binaries for **Windows 10/11 x64** and **Androi
 
 | File | Exact Size | Platform | When to Use It |
 | :--- | :---: | :--- | :--- |
-| `NexusPad-PC-v3.3.exe` | **37.5 MB** (`39,323,777` bytes) | **Windows 10/11 x64** | **Standalone PC receiver & dashboard.** Bundles Python, PyQt5, `vgamepad`, and brand assets in one executable. |
+| `NexusPad-PC-v3.3.exe` | **19.5 MB** (`20,396,513` bytes) | **Windows 10/11 x64** | **Standalone PC receiver & dashboard.** Bundles Python, PyQt5, `vgamepad`, and brand assets in one slim executable (unused Qt QML/OpenGL/WebGL DLLs stripped). |
 | `NexusPad-v3.3.apk` | **10.2 MB** (`10,711,911` bytes) | **Android 9+ (`minSdk 28`)** | **Mobile controller & remote app** (`com.nexusinput.pad`, `versionName 3.3.0`, `versionCode 6`, signed with debug keystore for direct sideloading). |
 
 > [!TIP]

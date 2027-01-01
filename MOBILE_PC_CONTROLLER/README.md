@@ -35,7 +35,7 @@ Switch visually between an **Xbox layout** and a **PS5 DualSense layout** on you
 
 | Folder | Version | Best For | Key Files |
 | :--- | :---: | :--- | :--- |
-| [**`Direct_Download/`**](./Direct_Download/README.md) | `3.3` | **Players** who want to install the Android APK and run the Windows `.exe` immediately | `NexusPad-PC-v3.3.exe` (37.5 MB), `NexusPad-v3.3.apk` (10.2 MB) |
+| [**`Direct_Download/`**](./Direct_Download/README.md) | `3.3` | **Players** who want to install the Android APK and run the Windows `.exe` immediately | `NexusPad-PC-v3.3.exe` (19.5 MB), `NexusPad-v3.3.apk` (10.2 MB) |
 | [**`Codebase/`**](./Codebase/README.md) | `3.3.0` | **Developers** who want to inspect, modify, or rebuild the Android app, PC companion, or brand assets | `android/`, `pc_app/`, `tools/`, legacy `pc_receiver/` |
 
 ---
