@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 280" width="1160" height="280" role="img" aria-label="GameFun animated hero banner">
+  <defs>
+    <linearGradient id="gfb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05131c"/>
+      <stop offset="55%" stop-color="#0a2233"/>
+      <stop offset="100%" stop-color="#091e1a"/>
+    </linearGradient>
+    <linearGradient id="gft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="280" rx="18" fill="url(#gfb)" stroke="#0e7490" stroke-width="1.4"/>
+  <!-- Diagonal glowing accent streaks -->
+  <line x1="780" y1="0" x2="940" y2="280" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="2"/>
+  <line x1="830" y1="0" x2="990" y2="280" stroke="#34d399" stroke-opacity="0.12" stroke-width="2"/>
+  <line x1="880" y1="0" x2="1040" y2="280" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- Badge -->
+  <rect x="52" y="42" width="196" height="26" rx="13" fill="#042f2e" stroke="#14b8a6" stroke-width="1"/>
+  <circle cx="68" cy="55" r="4.5" fill="#2dd4bf">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="82" y="59" class="c" font-size="11.5" fill="#99f6e4">TAURI v2 • BIG PICTURE</text>
+
+  <text x="52" y="122" class="t" font-size="56" font-weight="800" fill="url(#gft)" letter-spacing="1">GameFun</text>
+  <text x="52" y="156" class="t" font-size="19" fill="#cbd5e1">Console-grade PC game launcher, hardware tuner &amp; live FPS overlay</text>
+  <text x="52" y="186" class="c" font-size="13" fill="#7dd3fc">React 18  •  TypeScript 5.6  •  Rust 2021  •  SQLite  •  Windows Win32 / ETW</text>
+
+  <!-- Feature chips -->
+  <g transform="translate(52, 212)">
+    <rect x="0" y="0" width="136" height="34" rx="8" fill="#0f293a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="16" y="22" class="t" font-size="13" font-weight="600" fill="#e0f2fe">8 Game Stores</text>
+
+    <rect x="148" y="0" width="152" height="34" rx="8" fill="#0f293a" stroke="#2dd4bf" stroke-width="1"/>
+    <text x="164" y="22" class="t" font-size="13" font-weight="600" fill="#ccfbf1">49 IPC Commands</text>
+
+    <rect x="312" y="0" width="158" height="34" rx="8" fill="#0f293a" stroke="#34d399" stroke-width="1"/>
+    <text x="328" y="22" class="t" font-size="13" font-weight="600" fill="#d1fae5">10 Config Adapters</text>
+
+    <rect x="482" y="0" width="144" height="34" rx="8" fill="#0f293a" stroke="#fbbf24" stroke-width="1"/>
+    <text x="498" y="22" class="t" font-size="13" font-weight="600" fill="#fef3c7">ETW FPS Overlay</text>
+  </g>
+
+  <!-- Right side animated launcher card mockup -->
+  <g transform="translate(810, 44)">
+    <rect x="0" y="0" width="298" height="192" rx="14" fill="#091521" stroke="#38bdf8" stroke-width="1.3"/>
+    <rect x="14" y="14" width="270" height="22" rx="6" fill="#0f2537"/>
+    <circle cx="28" cy="25" r="4" fill="#f43f5e"/>
+    <circle cx="42" cy="25" r="4" fill="#fbbf24"/>
+    <circle cx="56" cy="25" r="4" fill="#34d399"/>
+    <text x="206" y="29" class="c" font-size="10" fill="#6ee7b7">● 144 FPS</text>
+
+    <!-- Game tile grid with animated focus ring -->
+    <rect x="16" y="50" width="80" height="96" rx="8" fill="#132d42"/>
+    <rect x="108" y="50" width="80" height="96" rx="8" fill="#123836"/>
+    <rect x="200" y="50" width="80" height="96" rx="8" fill="#1f2544"/>
+
+    <!-- Animated focus ring sweeping across tiles -->
+    <rect x="16" y="50" width="80" height="96" rx="8" fill="none" stroke="#38bdf8" stroke-width="3">
+      <animate attributeName="x" values="16;108;200;16" dur="4.5s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Mini bars at bottom -->
+    <rect x="16" y="162" width="120" height="12" rx="6" fill="#1e3a5f"/>
+    <rect x="148" y="162" width="60" height="12" rx="6" fill="#0f766e"/>
+    <rect x="220" y="162" width="60" height="12" rx="6" fill="#1d4ed8">
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

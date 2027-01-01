@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 280" width="1160" height="280" role="img" aria-label="NexusInput animated hero banner">
+  <defs>
+    <linearGradient id="nib" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0b21"/>
+      <stop offset="55%" stop-color="#1a1238"/>
+      <stop offset="100%" stop-color="#1f142a"/>
+    </linearGradient>
+    <linearGradient id="nit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="280" rx="18" fill="url(#nib)" stroke="#6d28d9" stroke-width="1.4"/>
+
+  <rect x="52" y="42" width="242" height="26" rx="13" fill="#231642" stroke="#a78bfa" stroke-width="1"/>
+  <circle cx="68" cy="55" r="4.5" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="82" y="59" class="c" font-size="11.5" fill="#e9d5ff">DINPUT → XINPUT BRIDGE</text>
+
+  <text x="52" y="122" class="t" font-size="56" font-weight="800" fill="url(#nit)" letter-spacing="1">NexusInput</text>
+  <text x="52" y="156" class="t" font-size="19" fill="#e2e8f0">Turn any USB, DirectInput, or PlayStation pad into a virtual Xbox 360 controller</text>
+  <text x="52" y="186" class="c" font-size="13" fill="#c4b5fd">Python 3  •  PyQt5 5.15  •  pygame 2.5  •  vgamepad (ViGEmBus)</text>
+
+  <g transform="translate(52, 212)">
+    <rect x="0" y="0" width="144" height="34" rx="8" fill="#231642" stroke="#a78bfa" stroke-width="1"/>
+    <text x="16" y="22" class="t" font-size="13" font-weight="600" fill="#ede9fe">125 / 250 / 500 Hz</text>
+
+    <rect x="156" y="0" width="150" height="34" rx="8" fill="#231642" stroke="#818cf8" stroke-width="1"/>
+    <text x="172" y="22" class="t" font-size="13" font-weight="600" fill="#e0e7ff">5 Built-in Presets</text>
+
+    <rect x="318" y="0" width="166" height="34" rx="8" fill="#2b1e10" stroke="#fbbf24" stroke-width="1"/>
+    <text x="334" y="22" class="t" font-size="13" font-weight="600" fill="#fef3c7">Visual Live Mapper</text>
+
+    <rect x="496" y="0" width="140" height="34" rx="8" fill="#231642" stroke="#34d399" stroke-width="1"/>
+    <text x="512" y="22" class="t" font-size="13" font-weight="600" fill="#d1fae5">System Tray App</text>
+  </g>
+
+  <!-- Right side animated dual analog stick translation -->
+  <g transform="translate(940, 140)">
+    <!-- Left ring (DInput) -->
+    <circle cx="-75" cy="0" r="56" fill="#17102e" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="-75" y="-68" text-anchor="middle" class="c" font-size="11" fill="#c4b5fd">RAW DINPUT</text>
+    <circle cx="-75" cy="0" r="14" fill="#a78bfa">
+      <animate attributeName="cx" values="-75;-55;-95;-75;-75" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-18;12;16;0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Signal bridge wave -->
+    <line x1="-15" y1="0" x2="15" y2="0" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-15" cy="0" r="4" fill="#fbbf24">
+      <animate attributeName="cx" values="-15;15" dur="0.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Right ring (XInput) -->
+    <circle cx="75" cy="0" r="56" fill="#1c1917" stroke="#fbbf24" stroke-width="2"/>
+    <text x="75" y="-68" text-anchor="middle" class="c" font-size="11" fill="#fde68a">VIRTUAL X360</text>
+    <circle cx="75" cy="0" r="14" fill="#34d399">
+      <animate attributeName="cx" values="75;95;55;75;75" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-18;12;16;0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

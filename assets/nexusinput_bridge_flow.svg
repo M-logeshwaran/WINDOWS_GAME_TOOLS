@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 220" width="1160" height="220" role="img" aria-label="NexusInput Signal Bridge Flow Diagram">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="220" rx="16" fill="#0f0c1d" stroke="#2e1065" stroke-width="1.5"/>
+  <text x="30" y="34" class="t" font-size="18" font-weight="700" fill="#f5f3ff">NexusInput Real-Time Signal Loop (125–500 Hz)</text>
+
+  <!-- Animated signal beam -->
+  <line x1="125" y1="118" x2="1035" y2="118" stroke="#4c1d95" stroke-width="4"/>
+  <circle cy="118" r="6" fill="#fbbf24">
+    <animate attributeName="cx" values="125;1035" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <g transform="translate(30, 68)">
+    <rect width="194" height="98" rx="12" fill="#1b1433" stroke="#a78bfa" stroke-width="1.4"/>
+    <text x="16" y="26" class="c" font-size="10.5" fill="#c4b5fd">POLL</text>
+    <text x="16" y="50" class="t" font-size="15" font-weight="700" fill="#fff">InputManager</text>
+    <text x="16" y="70" class="t" font-size="11.5" fill="#cbd5e1">pygame joystick events</text>
+    <text x="16" y="86" class="c" font-size="10" fill="#a78bfa">PhysicalController</text>
+  </g>
+  <g transform="translate(256, 68)">
+    <rect width="194" height="98" rx="12" fill="#1b1433" stroke="#818cf8" stroke-width="1.4"/>
+    <text x="16" y="26" class="c" font-size="10.5" fill="#a5b4fc">NORMALIZE</text>
+    <text x="16" y="50" class="t" font-size="15" font-weight="700" fill="#fff">NormalizedState</text>
+    <text x="16" y="70" class="t" font-size="11.5" fill="#cbd5e1">buttons, axes [-1,1], hats</text>
+    <text x="16" y="86" class="c" font-size="10" fill="#818cf8">dataclass snapshot</text>
+  </g>
+  <g transform="translate(482, 68)">
+    <rect width="194" height="98" rx="12" fill="#2b1e10" stroke="#fbbf24" stroke-width="1.4"/>
+    <text x="16" y="26" class="c" font-size="10.5" fill="#fde68a">TRANSFORM</text>
+    <text x="16" y="50" class="t" font-size="15" font-weight="700" fill="#fff">RemapEngine</text>
+    <text x="16" y="70" class="t" font-size="11.5" fill="#cbd5e1">deadzone • sensitivity • invert</text>
+    <text x="16" y="86" class="c" font-size="10" fill="#fbbf24">JSON ProfileManager</text>
+  </g>
+  <g transform="translate(708, 68)">
+    <rect width="194" height="98" rx="12" fill="#0b2620" stroke="#34d399" stroke-width="1.4"/>
+    <text x="16" y="26" class="c" font-size="10.5" fill="#6ee7b7">EMULATE</text>
+    <text x="16" y="50" class="t" font-size="15" font-weight="700" fill="#fff">VirtualXbox360Pad</text>
+    <text x="16" y="70" class="t" font-size="11.5" fill="#cbd5e1">vgamepad → ViGEmBus</text>
+    <text x="16" y="86" class="c" font-size="10" fill="#34d399">native XInput report</text>
+  </g>
+  <g transform="translate(934, 68)">
+    <rect width="196" height="98" rx="12" fill="#0f2336" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="16" y="26" class="c" font-size="10.5" fill="#7dd3fc">CONSUME</text>
+    <text x="16" y="50" class="t" font-size="15" font-weight="700" fill="#fff">Windows Games</text>
+    <text x="16" y="70" class="t" font-size="11.5" fill="#cbd5e1">GameFun, Steam, AAA titles</text>
+    <text x="16" y="86" class="c" font-size="10" fill="#38bdf8">Plug-and-play X360</text>
+  </g>
+
+  <text x="30" y="196" class="c" font-size="11.5" fill="#94a3b8">Optional sidecar: GameProcessWatcher swaps profiles automatically every 2s when psutil is installed.</text>
+</svg>

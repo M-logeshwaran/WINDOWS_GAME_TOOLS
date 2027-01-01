@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 340" width="1180" height="340" role="img" aria-label="WINDOWS_GAME_TOOLS Ecosystem Flow Diagram">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1180" height="340" rx="18" fill="url(#bg2)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="36" y="42" class="t" font-size="20" font-weight="700" fill="#f1f5f9">End-to-End Gaming Pipeline</text>
+  <text x="36" y="64" class="t" font-size="13" fill="#94a3b8">How physical controllers, NexusInput, GameFun, and Windows work together at runtime</text>
+
+  <!-- Connection Paths -->
+  <path id="p1" d="M210,165 L278,165" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="5 5" marker-end="url(#arr)"/>
+  <path id="p2" d="M478,165 L546,165" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 5" marker-end="url(#arr)"/>
+  <path id="p3" d="M776,125 L850,95" stroke="#34d399" stroke-width="2.2" marker-end="url(#arr)"/>
+  <path id="p4" d="M776,165 L850,165" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arr)"/>
+  <path id="p5" d="M776,205 L850,235" stroke="#f472b6" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- Animated packets -->
+  <circle r="4.5" fill="#c4b5fd">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M210,165 L278,165"/>
+  </circle>
+  <circle r="4.5" fill="#7dd3fc">
+    <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M478,165 L546,165"/>
+  </circle>
+  <circle r="4" fill="#6ee7b7">
+    <animateMotion dur="1.8s" begin="0.7s" repeatCount="indefinite" path="M776,125 L850,95"/>
+  </circle>
+  <circle r="4" fill="#fde68a">
+    <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M776,165 L850,165"/>
+  </circle>
+  <circle r="4" fill="#f9a8d4">
+    <animateMotion dur="1.8s" begin="1.1s" repeatCount="indefinite" path="M776,205 L850,235"/>
+  </circle>
+
+  <!-- Node 1: Physical Hardware -->
+  <rect x="36" y="110" width="174" height="110" rx="14" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <rect x="36" y="110" width="174" height="6" rx="3" fill="#64748b"/>
+  <text x="54" y="142" class="c" font-size="11" fill="#94a3b8">INPUT</text>
+  <text x="54" y="166" class="t" font-size="16" font-weight="700" fill="#f8fafc">Any Controller</text>
+  <text x="54" y="187" class="t" font-size="12" fill="#cbd5e1">USB / DInput / Twin PS2</text>
+  <text x="54" y="205" class="t" font-size="12" fill="#94a3b8">Xbox / PlayStation</text>
+
+  <!-- Node 2: NexusInput -->
+  <rect x="282" y="102" width="196" height="126" rx="14" fill="#17122b" stroke="#a78bfa" stroke-width="1.8"/>
+  <rect x="282" y="102" width="196" height="6" rx="3" fill="#a78bfa"/>
+  <text x="300" y="132" class="c" font-size="11" fill="#c4b5fd">BRIDGE • PYTHON</text>
+  <text x="300" y="156" class="t" font-size="17" font-weight="700" fill="#ede9fe">NexusInput</text>
+  <text x="300" y="177" class="t" font-size="12" fill="#ddd6fe">pygame → RemapEngine</text>
+  <text x="300" y="196" class="t" font-size="12" fill="#c4b5fd">Deadzone • Invert • Presets</text>
+  <text x="300" y="214" class="c" font-size="11" fill="#a78bfa">→ Virtual Xbox 360 (ViGEm)</text>
+
+  <!-- Node 3: GameFun -->
+  <rect x="550" y="92" width="226" height="146" rx="14" fill="#0c1f33" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="550" y="92" width="226" height="6" rx="3" fill="#38bdf8"/>
+  <text x="568" y="122" class="c" font-size="11" fill="#7dd3fc">LAUNCHER • TAURI v2</text>
+  <text x="568" y="148" class="t" font-size="18" font-weight="700" fill="#e0f2fe">GameFun Hub</text>
+  <text x="568" y="170" class="t" font-size="12" fill="#bae6fd">React 18 + Spatial FocusNav</text>
+  <text x="568" y="189" class="t" font-size="12" fill="#bae6fd">Rust Backend (49 IPC Cmds)</text>
+  <text x="568" y="208" class="c" font-size="11" fill="#38bdf8">SQLite (7 tables) • Audio Engine</text>
+
+  <!-- Outputs -->
+  <rect x="854" y="64" width="290" height="58" rx="12" fill="#0b241e" stroke="#34d399" stroke-width="1.4"/>
+  <text x="872" y="88" class="t" font-size="14" font-weight="700" fill="#d1fae5">8-Store Library Scanner</text>
+  <text x="872" y="108" class="t" font-size="11.5" fill="#6ee7b7">Steam, Epic, GOG, EA, Ubisoft, Battle.net, Rockstar, Xbox</text>
+
+  <rect x="854" y="136" width="290" height="58" rx="12" fill="#261d0b" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="872" y="160" class="t" font-size="14" font-weight="700" fill="#fef3c7">Config Tuning &amp; Backups</text>
+  <text x="872" y="180" class="t" font-size="11.5" fill="#fcd34d">10 Adapters (UE4/5, Unity, Source, Cyberpunk, RDR2…)</text>
+
+  <rect x="854" y="208" width="290" height="58" rx="12" fill="#2b1223" stroke="#f472b6" stroke-width="1.4"/>
+  <text x="872" y="232" class="t" font-size="14" font-weight="700" fill="#fce7f3">Live ETW FPS Overlay</text>
+  <text x="872" y="252" class="t" font-size="11.5" fill="#f9a8d4">Real-time Windows ETW tracing + GDI overlay HUD</text>
+
+  <!-- Bottom legend -->
+  <rect x="36" y="286" width="1108" height="32" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="58" cy="302" r="5" fill="#a78bfa"/>
+  <text x="70" y="306" class="t" font-size="12" fill="#cbd5e1">Optional standalone use — NexusInput works with any Windows game even without GameFun</text>
+  <circle cx="670" cy="302" r="5" fill="#38bdf8"/>
+  <text x="682" y="306" class="t" font-size="12" fill="#cbd5e1">GameFun works natively with Xbox / PlayStation pads out of the box</text>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="WINDOWS_GAME_TOOLS animated hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070913"/>
+      <stop offset="48%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#140c29"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .code { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+
+  <!-- Ambient glowing orbs -->
+  <circle cx="230" cy="110" r="190" fill="url(#orbA)">
+    <animate attributeName="cx" values="230;280;230" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="960" cy="220" r="220" fill="url(#orbB)">
+    <animate attributeName="cx" values="960;900;960" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle scanline -->
+  <rect x="0" y="0" width="1200" height="2" fill="#38bdf8" opacity="0.22">
+    <animate attributeName="y" values="0;340" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Corner brackets -->
+  <path d="M24 54 L24 24 L54 24" fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.8"/>
+  <path d="M1146 24 L1176 24 L1176 54" fill="none" stroke="#a78bfa" stroke-width="2.5" opacity="0.8"/>
+  <path d="M24 286 L24 316 L54 316" fill="none" stroke="#34d399" stroke-width="2.5" opacity="0.8"/>
+  <path d="M1146 316 L1176 316 L1176 286" fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.8"/>
+
+  <!-- Top telemetry badge -->
+  <rect x="64" y="48" width="236" height="28" rx="14" fill="#0b1220" stroke="#334155" stroke-width="1"/>
+  <circle cx="82" cy="62" r="5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="96" y="66" class="code" font-size="12" fill="#cbd5e1" letter-spacing="1">WINDOWS GAMING SUITE • v0.3</text>
+
+  <!-- Main Title -->
+  <text x="64" y="138" class="mono" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="1.5">WINDOWS_GAME_TOOLS</text>
+  <rect x="64" y="156" width="600" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Subtitle -->
+  <text x="64" y="196" class="mono" font-size="20" fill="#cbd5e1" font-weight="500">Two native Windows companions for a true console-style PC gaming setup</text>
+  <text x="64" y="226" class="mono" font-size="15" fill="#94a3b8">Unified multi-store launcher • Hardware-aware config tuning • ETW FPS overlay • Universal gamepad bridge</text>
+
+  <!-- Module Pills -->
+  <g transform="translate(64, 258)">
+    <rect x="0" y="0" width="218" height="44" rx="10" fill="#0f2336" stroke="#38bdf8" stroke-width="1.3"/>
+    <circle cx="22" cy="22" r="6" fill="#38bdf8" filter="url(#glow)"/>
+    <text x="38" y="20" class="mono" font-size="14" font-weight="700" fill="#e0f2fe">GameFun</text>
+    <text x="38" y="35" class="code" font-size="10.5" fill="#7dd3fc">Tauri v2 • Rust • React</text>
+
+    <rect x="234" y="0" width="228" height="44" rx="10" fill="#1e1638" stroke="#a78bfa" stroke-width="1.3"/>
+    <circle cx="256" cy="22" r="6" fill="#a78bfa" filter="url(#glow)"/>
+    <text x="272" y="20" class="mono" font-size="14" font-weight="700" fill="#ede9fe">NexusInput</text>
+    <text x="272" y="35" class="code" font-size="10.5" fill="#c4b5fd">Python • PyQt5 • ViGEmBus</text>
+
+    <rect x="478" y="0" width="168" height="44" rx="10" fill="#0b241e" stroke="#34d399" stroke-width="1.3"/>
+    <circle cx="500" cy="22" r="6" fill="#34d399" filter="url(#glow)"/>
+    <text x="516" y="20" class="mono" font-size="14" font-weight="700" fill="#d1fae5">8 Stores</text>
+    <text x="516" y="35" class="code" font-size="10.5" fill="#6ee7b7">10 Tuning Adapters</text>
+  </g>
+
+  <!-- Right Side Animated Controller & Pulse Graphic -->
+  <g transform="translate(940, 152)">
+    <circle cx="0" cy="0" r="106" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="6 8" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="82" fill="none" stroke="#a78bfa" stroke-width="1.2" stroke-dasharray="10 6" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="62" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+    <!-- Minimalist Gamepad Glyph -->
+    <path d="M-32,-12 C-38,-12 -44,6 -42,20 C-40,30 -32,32 -26,26 L-16,14 L16,14 L26,26 C32,32 40,30 42,20 C44,6 38,-12 32,-12 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round"/>
+    <!-- D-pad -->
+    <path d="M-23,-3 L-15,-3 M-19,-7 L-19,1" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Face buttons -->
+    <circle cx="20" cy="-6" r="2.6" fill="#34d399"/>
+    <circle cx="26" cy="0" r="2.6" fill="#f43f5e"/>
+    <circle cx="14" cy="0" r="2.6" fill="#38bdf8"/>
+    <circle cx="20" cy="6" r="2.6" fill="#fbbf24"/>
+    <!-- Center glowing core -->
+    <circle cx="0" cy="-2" r="4" fill="#a78bfa">
+      <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Floating HUD chips -->
+    <g transform="translate(52,-82)">
+      <rect x="0" y="0" width="90" height="26" rx="6" fill="#0b241e" stroke="#34d399" stroke-width="1"/>
+      <text x="11" y="17" class="code" font-size="11" fill="#6ee7b7">FPS • LIVE</text>
+      <animateTransform attributeName="transform" type="translate" values="52,-82;52,-88;52,-82" dur="3.4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(-142,58)">
+      <rect x="0" y="0" width="96" height="26" rx="6" fill="#1e1638" stroke="#a78bfa" stroke-width="1"/>
+      <text x="10" y="17" class="code" font-size="11" fill="#c4b5fd">XInput 500Hz</text>
+      <animateTransform attributeName="transform" type="translate" values="-142,58;-142,52;-142,58" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
