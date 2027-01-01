@@ -18,6 +18,24 @@
 
 ---
 
+## What is this?
+Two free Windows apps for playing PC games with a controller:
+
+- **GameFun**: see and launch your PC games from one full-screen menu.
+- **NexusInput**: makes old or cheap USB controllers work like an Xbox controller.
+
+## Which one do I need?
+- I want a game launcher → [download GameFun](./GameFun/Direct_Download/README.md)
+- My controller doesn't work in games → [run NexusInput](./NexusInput/README.md) (needs Python for now)
+
+## Get the code (developers)
+```powershell
+git clone https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS.git
+cd WINDOWS_GAME_TOOLS
+```
+
+---
+
 ## 🌟 Why This Repository Exists
 
 PC gaming on Windows is awesome — until you sit back with a controller and run into two everyday headaches:
