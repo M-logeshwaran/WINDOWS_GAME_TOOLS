@@ -1,0 +1,22 @@
+<resources>
+    <style name="Theme.NexusPad" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/bg_obsidian</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="colorPrimary">@color/xbox_neon</item>
+        <item name="colorPrimaryVariant">@color/xbox_neon</item>
+        <item name="colorSecondary">@color/ps5_sapphire</item>
+        <item name="android:colorBackground">@color/bg_obsidian</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <style name="Theme.NexusPad.Dialog" parent="Theme.MaterialComponents.DayNight.Dialog">
+        <item name="android:windowBackground">@drawable/bg_glass_dialog</item>
+        <item name="android:windowMinWidthMajor">72%</item>
+        <item name="android:windowMinWidthMinor">86%</item>
+        <item name="android:backgroundDimAmount">0.62</item>
+        <item name="colorAccent">@color/xbox_neon</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg_obsidian">#0B0E17</color>
+    <color name="surface_glass">#161B2B</color>
+    <color name="border_subtle">#2A3350</color>
+    <color name="xbox_neon">#5EE7FF</color>
+    <color name="ps5_sapphire">#7C5CFF</color>
+    <color name="text_primary">#F2F4FF</color>
+    <color name="text_secondary">#9AA3C0</color>
+</resources>

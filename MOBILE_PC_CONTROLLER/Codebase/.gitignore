@@ -1,0 +1,15 @@
+# Build artifacts & caches
+**/__pycache__/
+*.pyc
+*.pyo
+pc_app/build/
+pc_app/dist/
+pc_app/*.spec
+
+# Android Studio / Gradle local outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/

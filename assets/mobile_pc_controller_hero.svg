@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 280" width="1160" height="280" role="img" aria-label="NexusPad MOBILE_PC_CONTROLLER animated hero banner">
+  <defs>
+    <linearGradient id="npb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E17"/>
+      <stop offset="55%" stop-color="#13192B"/>
+      <stop offset="100%" stop-color="#191632"/>
+    </linearGradient>
+    <linearGradient id="npt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EE7FF"/>
+      <stop offset="58%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <linearGradient id="npring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EE7FF"/>
+      <stop offset="100%" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="280" rx="18" fill="url(#npb)" stroke="#2A3350" stroke-width="1.4"/>
+
+  <rect x="52" y="42" width="276" height="26" rx="13" fill="#161B2B" stroke="#5EE7FF" stroke-width="1"/>
+  <circle cx="68" cy="55" r="4.5" fill="#5EE7FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="82" y="59" class="c" font-size="11.5" fill="#CFFAFE">ANDROID → WINDOWS  •  P1–P4 XINPUT</text>
+
+  <text x="52" y="122" class="t" font-size="56" font-weight="800" fill="url(#npt)" letter-spacing="0.5">NexusPad</text>
+  <text x="52" y="156" class="t" font-size="19" fill="#F2F4FF">Turn Android phones into low-latency Xbox 360 controllers, touchpad, keyboard &amp; media remotes</text>
+  <text x="52" y="186" class="c" font-size="13" fill="#9AA3C0">Kotlin (Android 9+)  •  Wi-Fi UDP 42420 / BT HID  •  PyQt5  •  ViGEmBus  •  Win32 SendInput</text>
+
+  <g transform="translate(52, 212)">
+    <rect x="0" y="0" width="136" height="34" rx="8" fill="#161B2B" stroke="#5EE7FF" stroke-width="1"/>
+    <text x="16" y="22" class="t" font-size="13" font-weight="600" fill="#E0F2FE">v3.3 Release</text>
+
+    <rect x="148" y="0" width="166" height="34" rx="8" fill="#161B2B" stroke="#60A5FA" stroke-width="1"/>
+    <text x="164" y="22" class="t" font-size="13" font-weight="600" fill="#DBEAFE">4-Player Parallel</text>
+
+    <rect x="326" y="0" width="154" height="34" rx="8" fill="#161B2B" stroke="#7C5CFF" stroke-width="1"/>
+    <text x="342" y="22" class="t" font-size="13" font-weight="600" fill="#EDE9FE">Xbox &amp; PS5 UI</text>
+
+    <rect x="492" y="0" width="174" height="34" rx="8" fill="#161B2B" stroke="#34D399" stroke-width="1"/>
+    <text x="508" y="22" class="t" font-size="13" font-weight="600" fill="#D1FAE5">Touchpad / KB / Media</text>
+  </g>
+
+  <!-- Right side animated Android phone -> UDP pulse -> PC XInput node -->
+  <g transform="translate(955, 140)">
+    <!-- Scanning rings -->
+    <circle cx="-82" cy="0" r="42" fill="none" stroke="url(#npring)" stroke-width="1.2" opacity="0.35">
+      <animate attributeName="r" values="36;62" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Phone silhouette -->
+    <rect x="-108" y="-44" width="52" height="88" rx="10" fill="#161B2B" stroke="#5EE7FF" stroke-width="2"/>
+    <circle cx="-82" cy="-26" r="3" fill="#2A3350"/>
+    <circle cx="-90" cy="4" r="9" fill="#0B0E17" stroke="#5EE7FF" stroke-width="1.2"/>
+    <circle cx="-72" cy="14" r="6" fill="#0B0E17" stroke="#7C5CFF" stroke-width="1.2"/>
+    <text x="-82" y="64" text-anchor="middle" class="c" font-size="10.5" fill="#9AA3C0">PHONE (P1–P4)</text>
+
+    <!-- Signal bridge line & traveling packet -->
+    <line x1="-50" y1="0" x2="36" y2="0" stroke="#2A3350" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-50" y1="0" x2="36" y2="0" stroke="url(#npring)" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"/>
+    <circle cx="-46" cy="0" r="4.5" fill="#5EE7FF">
+      <animate attributeName="cx" values="-46;32" dur="0.85s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#5EE7FF;#7C5CFF;#5EE7FF" dur="0.85s" repeatCount="indefinite"/>
+    </circle>
+    <text x="-7" y="-12" text-anchor="middle" class="c" font-size="10" fill="#5EE7FF">UDP :42420</text>
+
+    <!-- PC XInput receiver box -->
+    <rect x="40" y="-36" width="84" height="72" rx="12" fill="#161B2B" stroke="#7C5CFF" stroke-width="2"/>
+    <text x="82" y="-6" text-anchor="middle" class="c" font-size="12" font-weight="700" fill="#F2F4FF">X360</text>
+    <text x="82" y="13" text-anchor="middle" class="c" font-size="10" fill="#5EE7FF">ViGEmBus</text>
+    <text x="82" y="64" text-anchor="middle" class="c" font-size="10.5" fill="#9AA3C0">WINDOWS PC</text>
+  </g>
+</svg>

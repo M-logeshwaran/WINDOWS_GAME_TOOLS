@@ -16,6 +16,7 @@ This folder holds **all brand-new, self-contained animated SVG graphics** used a
 | `gamefun_tuning_pipeline.svg` | `1160×230` | Moving pulse dot across the 5-step Detect → Match → Compute → Apply → Measure pipeline | [`GameFun/Codebase/src/tuning/README.md`](../GameFun/Codebase/src/tuning/README.md) |
 | `nexusinput_hero.svg` | `1160×280` | Synchronized DInput-to-XInput dual analog stick motion & signal bridge pulse | [`NexusInput/README.md`](../NexusInput/README.md) |
 | `nexusinput_bridge_flow.svg` | `1160×220` | Continuous signal loop packet from `InputManager` to `Windows Games` | [`NexusInput/Codebase/README.md`](../NexusInput/Codebase/README.md) |
+| `mobile_pc_controller_hero.svg` | `1160×280` | Pulsing Android phone scan ring & UDP `:42420` packet flowing to PC XInput | [`MOBILE_PC_CONTROLLER/README.md`](../MOBILE_PC_CONTROLLER/README.md), [`MOBILE_PC_CONTROLLER/Codebase/README.md`](../MOBILE_PC_CONTROLLER/Codebase/README.md) |
 
 ---
 

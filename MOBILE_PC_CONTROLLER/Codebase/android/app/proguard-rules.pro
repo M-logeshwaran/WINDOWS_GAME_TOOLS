@@ -1,0 +1,1 @@
+# NexusPad proguard rules
